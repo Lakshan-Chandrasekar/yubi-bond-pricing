@@ -1,0 +1,11 @@
+# Fully pinned, including transitive dependencies. Runtime needs only numpy;
+# pytest/hypothesis/QuantLib are for the verification suite (QuantLib = independent parity oracle).
+numpy==2.2.6
+pytest==8.3.5
+iniconfig==2.3.0
+packaging==26.3
+pluggy==1.6.0
+hypothesis==6.131.0
+attrs==26.1.0
+sortedcontainers==2.4.0
+QuantLib==1.40

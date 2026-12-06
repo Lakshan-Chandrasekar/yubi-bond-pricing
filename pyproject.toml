@@ -1,0 +1,14 @@
+[project]
+name = "bondpricer"
+version = "1.0.0"
+description = "Deterministic, high-throughput fixed-rate bond pricing engine"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.2.6"]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5", "hypothesis==6.131.0", "QuantLib==1.40"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-q"
